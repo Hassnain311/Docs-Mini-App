@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+*{
+    font-family: sans-serif;
+}
+
+::selection{
+    color:rgb(213, 138, 0)
+}
